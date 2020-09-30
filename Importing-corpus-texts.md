@@ -1,0 +1,26 @@
+New texts can be added to an existing corpus database, and updated texts can also be imported, assuming the import command is set to overwrite texts already in the system that match the filename, which is used as the corpus text's unique identifier.
+
+However, in some instances, updated texts may contain *new* filenames, so this update import would not be possible. Therefore, let's first outline the steps for doing a fresh import
+
+## Prepwork
+- [ ] Check for any changes or additions to the [metadata & header maps](https://drive.google.com/drive/folders/1B0giVT429xQdiY35M__om1lTo-5WuB2t) (currently: colleges & assignment types)
+
+## Overview of import steps
+1. (`ssh markfull@markfullmer.com && cd public_html/api && vendor/bin/drush cr && vendor/bin/drush sql-dump > YYYYMMDD.sql`) Download the live database from the production server.
+1. `lando db-import <filename>` (Import that database into the local development site)
+1. `lando drush cr && lando drush corpus-wipe && lando drush corpus-word-wipe && lando drush corpus-lemma-wipe` (Clear the cache, delete all existing corpus texts, and clear out the word & lemma search indices)
+1. `lando db-export YYYYMMDD-pre-import.sql` (Create a database snapshot of this (i.e., prior to doing the import) to save time retesting if anything should go wrong.)
+1. Locate all corpus text files to be imported in `corpus_data`
+1. Import the texts `lando drush corpus-import corpus_data`
+1. After this has completed, you can check that the number of texts imported match the expected number from the script output.
+1. `lando db-export YYYYMMDD-pre-deploy.sql` (Create a database snapshot of this (i.e., prior to doing search indexing) to save time retesting if anything should go wrong.)
+1. Create search indices locally: `lando drush cwc && lando drush clc`
+1. Optionally, check for duplicates: `lando drush corpus-dedupe`
+1. Verify that the local consumer OAuth endpoints are pointing to the correct location (`lando drush config-get simple_oauth.settings --include-overridden`)
+1. Spin up the frontend locally: `cd ~/Sites/crow_frontend && ng serve`, 
+1. Interact with the frontend & verify the corpus numbers & metadata numbers look correct.
+1. In the frontend, update the [total number of corpus texts displayed on the homepage](https://github.com/writecrow/crow_frontend/blob/master/src/app/home/home.component.html#L6) to match the new imported number.
+1. Export the database `lando db-export YYYYMMDD-deploy.sql` (from the remote server, this can be done via `mysql -u <username> -D <databasename> < YYYYMMDD-deploy.sql`)
+1. To prevent production server downtime, have two databases on the production server that can be switched. Switch the database endpoint in `sites/default/settings.local.php` to the database that was recently imported.
+1. Clear the cache (`vendor/bin/drush cr`)
+1. Verify that the remote consumer OAuth endpoints are pointing to the correct location (`vendor/bin/drush config-get simple_oauth.settings --include-overridden`)
