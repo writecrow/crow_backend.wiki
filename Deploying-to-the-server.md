@@ -1,6 +1,6 @@
 ## Deployment steps
 
-1. If a new database with imported texts needs to be imported: `mysql -u markfull_crowapi -p markfull_devcrowapi < YYYYMMDD-deploy.sql`
+1. If a new database with imported texts needs to be imported: `mysql -u <user> -p <database> < YYYYMMDD-deploy.sql`
 2. If changes are to be introduced on the frontend, locally run a new build of the frontend via `ng serve --prod` and then deploy the files generated in `dist/crow` to the production server.
 
 ## Post-deployment checklist
