@@ -6,7 +6,7 @@ This guide is designed to be a starting point or model for researchers planning 
 The software discussed here is not a plug-and-play end product. Making it work with your corpus data requires significant reconfiguration, and assumes access to substantial knowledge of both web development in general and Drupal and Angular development in specific.
 
 ### First step
-Read the [executive summary](https://github.com/writecrow/crow_backend/files/7412826/crow-interface.pdf) to determine if this approach fits your corpus goals.
+Read the [executive summary](https://github.com/writecrow/crow_backend/files/7412826/crow-interface.pdf) (PDF) to determine if this approach fits your corpus goals.
 
 ## Contents
 
