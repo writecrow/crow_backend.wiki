@@ -23,7 +23,7 @@ The user interface for the Crow corpus Interface Design is designed to caterer t
 1. [Overview: the website frontend](https://github.com/writecrow/crow_frontend#corpus--repository-frontend)
 
 ## Context & case studies
-1. [Case study: Adapting the software for a multilingual corpus, MACAWS]()
+1. [Case study: Adapting the software for a multilingual corpus, MACAWS](https://github.com/writecrow/crow_backend/wiki/Case-Study:-Macaws)
 
 
 
