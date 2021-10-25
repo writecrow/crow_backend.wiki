@@ -32,7 +32,7 @@ The user interface for the Crow corpus Interface Design is designed to caterer t
 * [How to construct requests via the API](https://github.com/writecrow/crow_frontend##the-api)
 
 ## Context & case studies
-1. [Case study: Adapting the software for a multilingual corpus, MACAWS](https://github.com/writecrow/crow_backend/wiki/Case-Study:-Macaws)
+* [Case study: Adapting the software for a multilingual corpus, MACAWS](https://github.com/writecrow/crow_backend/wiki/Case-Study:-Macaws)
 
 
 
