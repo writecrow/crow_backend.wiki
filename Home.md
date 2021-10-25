@@ -2,7 +2,7 @@
 
 This wiki provides information on the corpus web software that runs [Crow, the corpus & repository of writing](https://crow.corporaproject.org). It is intended to be starting point or template for researchers to develop their own web-based corpora platforms.
 
-Documentation is underway, but here are some initial things to peruse:
+This documentation is a work in progress.
 
 
 1. [Overview: the website backend](https://github.com/writecrow/crow_backend#corpusrepository-backend)
