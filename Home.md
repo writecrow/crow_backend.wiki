@@ -3,7 +3,7 @@
 ### Who is this for?
 This guide is designed to be a starting point or template for researchers who are planning to develop their own web-based corpora. It documents the software design, and deployment process for, Crow, the corpus & repository of writing, which is located at https://crow.corporaproject.org. 
 
-**The software discussed here is NOT a plug-and-play end product. Making it work with your corpus data requires significant configuration, and assumes access to substantial knowledge of both web development in general and Drupal and Angular development in specific.**
+The software discussed here is not a plug-and-play end product. Making it work with your corpus data requires significant configuration, and assumes access to substantial knowledge of both web development in general and Drupal and Angular development in specific.
 
 ### First step
 Read the executive summary to determine if this approach fits your corpus goals.
