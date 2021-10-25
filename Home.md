@@ -2,7 +2,7 @@
 
 This wiki provides information on the corpus web software that runs [Crow, the corpus & repository of writing](https://crow.corporaproject.org). 
 
-**Purpose:** a starting point or template for researchers to develop their own web-based corpora platforms.
+**Who is this for:** this guide is designed to be a starting point or template for researchers who are planning to develop their own web-based corpora.
 
 **First step:** read the executive summary to determine if this approach fits your corpus goals.
 
