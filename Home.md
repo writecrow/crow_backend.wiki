@@ -7,7 +7,7 @@
 ## Contents
 
 ### The "backend": Data storage & retrieval via the  application programming interface (API)
-* Software profile: PHP (Drupal CMS, v9), with MySQL/MariaDB database architecture
+[![Drupal 9 site](https://img.shields.io/badge/drupal-9-blue.svg)](https://drupal.org) [![PHP](https://img.shields.io/badge/PHP-%5E7.1.3-green.svg)](https://php.net) [![MySQL](https://img.shields.io/badge/MySQL-%5E7-orange.svg)](https://mysql.com)
 
 The dataset that makes up the Corpus and Repository of Writing (Crow) is a large-scale learner corpus of English writing samples from university foundational writing courses, as well as pedagogical materials used in those courses. It is designed to contain tens of thousands of individual texts, searchable by word, phrase, or metadata.
 
@@ -18,7 +18,7 @@ The dataset that makes up the Corpus and Repository of Writing (Crow) is a large
 * [Updating software dependencies](https://github.com/writecrow/crow_backend/wiki/Updating-Drupal-core-&-contrib)
 
 ### The "frontend": Design and usability considerations for a corpus interface
-* Software profile: Angular (v10)
+[![Angular](https://img.shields.io/badge/Angular-%5E10-black.svg)](https://angular.io/)
 
 The user interface for the Crow corpus Interface Design is designed to caterer to multiple audiences -- corpus researchers, writing teachers, and students. Registration is required, with different tiers of access.
 
