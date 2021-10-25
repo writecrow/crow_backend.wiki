@@ -19,6 +19,7 @@ The dataset that makes up the Corpus and Repository of Writing (Crow) is a large
 * [Deploying to a server](https://github.com/writecrow/crow_backend/wiki/Deploying-to-the-server)
 * [Updating software dependencies](https://github.com/writecrow/crow_backend/wiki/Updating-Drupal-core-&-contrib)
 * [Performance considerations: What to expect for page load times](https://github.com/writecrow/crow_backend/wiki/Page-load-times-and-performance)
+* [Email integration](https://github.com/writecrow/crow_backend/wiki/Email-configuration)
 
 ### The "frontend": Design and usability considerations for a corpus interface
 [![Angular](https://img.shields.io/badge/Angular-%5E10-red.svg)](https://angular.io/)
