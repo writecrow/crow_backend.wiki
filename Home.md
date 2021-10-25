@@ -2,8 +2,8 @@
 
 This wiki provides information on the corpus web software that runs [Crow, the corpus & repository of writing](https://crow.corporaproject.org). It is intended to be starting point or template for researchers to develop their own web-based corpora platforms.
 
-This documentation is a work in progress.
 
+## Contents
 
 1. [Overview: the website backend](https://github.com/writecrow/crow_backend#corpusrepository-backend)
 2. [Overview: the website frontend](https://github.com/writecrow/crow_frontend#corpus--repository-frontend)
@@ -11,6 +11,7 @@ This documentation is a work in progress.
 3. [Importing repository materials](https://github.com/writecrow/crow_backend/wiki/Importing-repository-materials)
 4. [Deploying to a server](https://github.com/writecrow/crow_backend/wiki/Deploying-to-the-server)
 5. [Updating software dependencies](https://github.com/writecrow/crow_backend/wiki/Updating-Drupal-core-&-contrib)
+6. [Case study: Adapting the software for a multilingual corpus, MACAWS]()
 
 
 
