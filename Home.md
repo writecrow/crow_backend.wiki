@@ -1,7 +1,7 @@
 ## Welcome to the Corpus Developer Do It Yourself (DIY) Toolkit!
 
 ### Who is this for?
-This guide is designed to be a starting point or model for researchers planning to develop their own web-based corpora. It documents the software design, and deployment process for, Crow, the corpus & repository of writing, which is located at https://crow.corporaproject.org. 
+This guide is designed to be a starting point or model for researchers planning to develop their own web-based corpus. It documents the software design, and deployment process for, Crow, the corpus & repository of writing, which is located at https://crow.corporaproject.org. 
 
 The software discussed here is not a plug-and-play end product. Making it work with your corpus data requires significant configuration, and assumes access to substantial knowledge of both web development in general and Drupal and Angular development in specific.
 
