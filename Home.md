@@ -1,8 +1,10 @@
 ## Welcome to the Corpus Developer Toolkit!
 
-**Who is this for:** this guide is designed to be a starting point or template for researchers who are planning to develop their own web-based corpora. It documents the software design, and deployment process for, Crow, the corpus & repository of writing, which is located at https://crow.corporaproject.org. 
+### Who is this for?
+This guide is designed to be a starting point or template for researchers who are planning to develop their own web-based corpora. It documents the software design, and deployment process for, Crow, the corpus & repository of writing, which is located at https://crow.corporaproject.org. 
 
-**First step:** read the executive summary to determine if this approach fits your corpus goals.
+### First step
+Read the executive summary to determine if this approach fits your corpus goals.
 
 ## Contents
 
