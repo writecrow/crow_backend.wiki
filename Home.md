@@ -5,13 +5,18 @@ This wiki provides information on the corpus web software that runs [Crow, the c
 
 ## Contents
 
+## The "backend" and API
 1. [Overview: the website backend](https://github.com/writecrow/crow_backend#corpusrepository-backend)
-2. [Overview: the website frontend](https://github.com/writecrow/crow_frontend#corpus--repository-frontend)
 2. [Importing corpus texts](https://github.com/writecrow/crow_backend/wiki/Importing-corpus-texts)
 3. [Importing repository materials](https://github.com/writecrow/crow_backend/wiki/Importing-repository-materials)
 4. [Deploying to a server](https://github.com/writecrow/crow_backend/wiki/Deploying-to-the-server)
 5. [Updating software dependencies](https://github.com/writecrow/crow_backend/wiki/Updating-Drupal-core-&-contrib)
-6. [Case study: Adapting the software for a multilingual corpus, MACAWS]()
+
+## The "fronted" and design/usability considerations
+1. [Overview: the website frontend](https://github.com/writecrow/crow_frontend#corpus--repository-frontend)
+
+## Context & case studies
+1. [Case study: Adapting the software for a multilingual corpus, MACAWS]()
 
 
 
