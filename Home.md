@@ -18,7 +18,7 @@ The dataset that makes up the Corpus and Repository of Writing (Crow) is a large
 * [Updating software dependencies](https://github.com/writecrow/crow_backend/wiki/Updating-Drupal-core-&-contrib)
 
 ### The "frontend": Design and usability considerations for a corpus interface
-[![Angular](https://img.shields.io/badge/Angular-%5E10-black.svg)](https://angular.io/)
+[![Angular](https://img.shields.io/badge/Angular-%5E10-red.svg)](https://angular.io/)
 
 The user interface for the Crow corpus Interface Design is designed to caterer to multiple audiences -- corpus researchers, writing teachers, and students. Registration is required, with different tiers of access.
 
