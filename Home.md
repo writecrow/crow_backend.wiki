@@ -1,8 +1,9 @@
 ## Welcome to the Corpus Developer Toolkit!
 
-This wiki provides information on the corpus web software that runs [Crow, the corpus & repository of writing](https://crow.corporaproject.org). It is intended to be starting point or template for researchers to develop their own web-based corpora platforms.
+This wiki provides information on the corpus web software that runs [Crow, the corpus & repository of writing](https://crow.corporaproject.org). 
 
-First step: read the executive summary to determine if this approach fits your corpus goals.
+**Purpose:** a starting point or template for researchers to develop their own web-based corpora platforms.
+**First step:** read the executive summary to determine if this approach fits your corpus goals.
 
 ## Contents
 
