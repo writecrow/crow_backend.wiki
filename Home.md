@@ -25,11 +25,11 @@ The dataset that makes up the Corpus and Repository of Writing (Crow) is a large
 The user interface for the Crow corpus Interface Design is designed to caterer to multiple audiences -- corpus researchers, writing teachers, and students. Registration is required, with different tiers of access.
 
 * [Overview: the website frontend](https://github.com/writecrow/crow_frontend#corpus--repository-frontend)
-* [Quickstart](https://github.com/writecrow/crow_frontend##quickstart)
-* [The architecture of this web-based corpus](https://github.com/writecrow/crow_frontend##architecture)
-* [Building your own corpus](https://github.com/writecrow/crow_frontend##building-your-own-corpus)
-* [How to make changes to the code](https://github.com/writecrow/crow_frontend##usage)
-* [How to construct requests via the API](https://github.com/writecrow/crow_frontend##the-api)
+* [Quickstart](https://github.com/writecrow/crow_frontend#quickstart)
+* [The architecture of this web-based corpus](https://github.com/writecrow/crow_frontend#architecture)
+* [Building your own corpus](https://github.com/writecrow/crow_frontend#building-your-own-corpus)
+* [How to make changes to the code](https://github.com/writecrow/crow_frontend#usage)
+* [How to construct requests via the API](https://github.com/writecrow/crow_frontend#the-api)
 
 ## Context & case studies
 * [Case study: Adapting the software for a multilingual corpus, MACAWS](https://github.com/writecrow/crow_backend/wiki/Case-Study:-Macaws)
