@@ -11,7 +11,8 @@ However, in some instances, updated texts may contain *new* filenames, so this u
 1. (For reimporting UA) `lando drush cr && lando drush corpus-wipe --institution="147" && lando drush corpus-word-wipe && lando drush corpus-lemma-wipe` (Clear the cache, delete all existing corpus texts, and clear out the word & lemma search indices)
 1. `lando db-export YYYYMMDD-pre-import.sql` (Create a database snapshot of this (i.e., prior to doing the import) to save time retesting if anything should go wrong.)
 1. Locate all corpus text files to be imported in `corpus_data`
-1. Run `count.sh` to check that the expected import number will match
+1. Run `count.sh` to check for duplicate files
+1, Run `find corpus_data -mindepth 1 -type f -name "*.txt" -printf x | wc -c` to check that the expected import number will match
 1. Remove problematic `Form�t` with regex `Form[^a-z\s]t`
 1. Import the texts `lando drush corpus-import /app/corpus_data`
 1. After this has completed, you can check that the number of texts imported match the expected number from the script output.
