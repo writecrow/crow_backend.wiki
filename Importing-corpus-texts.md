@@ -13,7 +13,6 @@ However, in some instances, updated texts may contain *new* filenames, so this u
 1. Locate all corpus text files to be imported in `corpus_data`
 1. Run `count.sh` to check for duplicate files
 1, Run `find corpus_data -mindepth 1 -type f -name "*.txt" -printf x | wc -c` to check that the expected import number will match
-1. Remove problematic `Form�t` with regex `Form[^a-z\s]t`
 1. Import the texts `lando drush corpus-import /app/corpus_data`
 1. After this has completed, you can check that the number of texts imported match the expected number from the script output.
 1. `lando db-export YYYYMMDD-pre-deploy.sql` (Create a database snapshot of this (i.e., prior to doing search indexing) to save time retesting if anything should go wrong.)
