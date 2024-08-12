@@ -2,9 +2,6 @@ New texts can be added to an existing corpus database, and updated texts can als
 
 However, in some instances, updated texts may contain *new* filenames, so this update import would not be possible. Therefore, let's first outline the steps for doing a fresh import
 
-## Prepwork
-- [ ] Check for any changes or additions to the [metadata & header maps](https://drive.google.com/drive/folders/1B0giVT429xQdiY35M__om1lTo-5WuB2t) (currently: colleges & assignment types)
-
 ## Overview of import steps
 1. (`ssh <user>@<host> && cd public_html/api && vendor/bin/drush cr && vendor/bin/drush sql-dump > YYYYMMDD.sql`) Download the live database from the production server.
 1. `lando db-import <filename>` (Import that database into the local development site)
