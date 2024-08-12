@@ -14,10 +14,10 @@ However, in some instances, updated texts may contain *new* filenames, so this u
 1. Run `count.sh` to check for duplicate files
 1, Run `find corpus_data -mindepth 1 -type f -name "*.txt" -printf x | wc -c` to check that the expected import number will match
 1. Import the texts `lando drush corpus-import /app/corpus_data`
-1. After this has completed, you can check that the number of texts imported match the expected number from the script output.
+1. Check for duplicate text content: `lando drush corpus-dedupe`
+1. Check that the number of texts imported match the expected number from the script output. If it doesn't, run `sh filelist.sh && mv corpus_data/provided_files.txt provided_files.txt && lando drush corpus-dedupe-provided`.
 1. `lando db-export YYYYMMDD-pre-deploy.sql` (Create a database snapshot of this (i.e., prior to doing search indexing) to save time retesting if anything should go wrong.)
 1. Create search indices locally: `lando drush cwc && lando drush clc`
-1. Optionally, check for duplicates: `lando drush corpus-dedupe`
 1. Check [assignment map for updates](https://docs.google.com/spreadsheets/d/15pbq-M-KHzTlD8CiExVNtzsSOmG6wNuCHz8Fe3fYYEc/edit?gid=1088166329#gid=1088166329)
 1. Verify that the local consumer OAuth endpoints are pointing to the correct location (`lando drush config-get simple_oauth.settings --include-overridden`)
 1. Spin up the frontend locally: `cd ~/Sites/crow_frontend && ng serve`, 
