@@ -20,11 +20,9 @@ However, in some instances, updated texts may contain *new* filenames, so this u
 1. `lando db-export YYYYMMDD-pre-deploy.sql` (Create a database snapshot of this (i.e., prior to doing search indexing) to save time retesting if anything should go wrong.)
 1. Create search indices locally: `lando drush cwc && lando drush clc`
 1. Check [assignment map for updates](https://docs.google.com/spreadsheets/d/15pbq-M-KHzTlD8CiExVNtzsSOmG6wNuCHz8Fe3fYYEc/edit?gid=1088166329#gid=1088166329)
-1. Verify that the local consumer OAuth endpoints are pointing to the correct location (`lando drush config-get simple_oauth.settings --include-overridden`)
-1. Spin up the frontend locally: `cd ~/Sites/crow_frontend && ng serve`, 
-1. Interact with the frontend & verify the corpus numbers & metadata numbers look correct.
 1. Navigate to https://api.corporaproject.org/corpus_search and populate the JSON in the frontend to update the [total number of corpus texts displayed on the homepage](https://github.com/writecrow/crow_frontend/blob/master/src/app/home/home.component.html#L6) to match the new imported number
+1. Spin up the frontend locally: `cd ~/Sites/crow_frontend && ng serve`
+1. Interact with the frontend & verify the corpus numbers & metadata numbers look correct.
 1. Export the database `lando db-export YYYYMMDD-deploy.sql` (from the remote server, this can be done via `mysql -u <username> -D <databasename> < YYYYMMDD-deploy.sql`)
-1. To prevent production server downtime, have two databases on the production server that can be switched. Switch the database endpoint in `sites/default/settings.local.php` to the database that was recently imported.
-1. Clear the cache (`vendor/bin/drush cr`)
-1. Verify that the remote consumer OAuth endpoints are pointing to the correct location (`vendor/bin/drush config-get simple_oauth.settings --include-overridden`)
+1. SFTP to server.
+1. Import and clear the cache: `drush sqlc < YYYYMMDD-deploy.sql && drush cr`
