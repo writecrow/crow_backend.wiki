@@ -5,7 +5,10 @@ However, in some instances, updated texts may contain *new* filenames, so this u
 ## Overview of import steps
 1. (`ssh <user>@<host> && cd public_html/api && vendor/bin/drush cr && vendor/bin/drush sql-dump > YYYYMMDD.sql`) Download the live database from the production server. 
 1. `lando db-import <filename>` (Import that database into the local development site)
-1. (For reimporting UA) `lando drush cr && lando drush corpus-wipe --institution="147" && lando drush corpus-word-wipe && lando drush corpus-lemma-wipe` (Clear the cache, delete all existing corpus texts, and clear out the word & lemma search indices; NAU=328; Purdue=7)
+1. Clear data before importing:
+  - UA: `lando drush cr && lando drush corpus-wipe --institution="147" && lando drush corpus-word-wipe && lando drush corpus-lemma-wipe`
+  - Purdue: `lando drush cr && lando drush corpus-wipe --institution="7" && lando drush corpus-word-wipe && lando drush corpus-lemma-wipe`
+  - NAU: `lando drush cr && lando drush corpus-wipe --institution="382" && lando drush corpus-word-wipe && lando drush corpus-lemma-wipe`
 1. `lando db-export YYYYMMDD-pre-import.sql` (Create a database snapshot of this (i.e., prior to doing the import) to save time retesting if anything should go wrong.)
 1. Locate all corpus text files to be imported in `corpus_data`
 1. Run `count.sh` to check for duplicate files
