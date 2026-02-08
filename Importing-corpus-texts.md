@@ -20,7 +20,8 @@ However, in some instances, updated texts may contain *new* filenames, so this u
 1. After this has completed, you can check that the number of texts imported match the expected number from the script output.
 1. `lando db-export YYYYMMDD-pre-deploy.sql` (Create a database snapshot of this (i.e., prior to doing search indexing) to save time retesting if anything should go wrong.)
 1. Create search indices locally: `lando drush cww && lando drush clw && lando drush cwc && lando drush clc`
-1. Check [assignment map for updates](https://docs.google.com/spreadsheets/d/15pbq-M-KHzTlD8CiExVNtzsSOmG6wNuCHz8Fe3fYYEc/edit?gid=1088166329#gid=1088166329)
+1. Check [assignment descriptions for updates](https://docs.google.com/spreadsheets/d/15pbq-M-KHzTlD8CiExVNtzsSOmG6wNuCHz8Fe3fYYEc/edit?gid=1088166329#gid=1088166329)
+1. Check for [course description updates](https://docs.google.com/spreadsheets/d/1bduzlN9EtyxVlae_hxyrNTtcZwfXZHwEmNmTWeXRgX4/edit?gid=0#gid=0)
 1. Navigate to https://api.corporaproject.org/corpus_search and populate the JSON in the frontend to update the [cached-for-performance base data](https://github.com/writecrow/crow_frontend/blob/main/src/app/corpus/corpus-base.json)
 1. Spin up the frontend locally: `cd ~/Sites/crow_frontend && ng serve`
 1. Interact with the frontend & verify the corpus numbers & metadata numbers look correct.
