@@ -5,6 +5,7 @@ However, in some instances, updated texts may contain *new* filenames, so this u
 ## Overview of import steps
 1. Are there new universities being represented? If so, `ImporterHelper::getInstitutionalCourse()` will need to be updated.
 1. Download the live database from the production server via `db-pull-crow` (a.k.a., `ssh <user>@<host> && cd public_html/api && vendor/bin/drush cr && vendor/bin/drush sql-dump > YYYYMMDD.sql`) 
+1. `sh cleandb.sh <filename>`
 1. `lando db-import <filename>` (Import that database into the local development site)
 1. Clear data before importing:
   - UA: `lando drush cr && lando drush corpus-wipe --institution="147"`
