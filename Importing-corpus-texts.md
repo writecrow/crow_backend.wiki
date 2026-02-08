@@ -3,6 +3,7 @@ New texts can be added to an existing corpus database, and updated texts can als
 However, in some instances, updated texts may contain *new* filenames, so this update import would not be possible. Therefore, let's first outline the steps for doing a fresh import
 
 ## Overview of import steps
+1. Are there new universities being represented? If so, `ImporterHelper::getInstitutionalCourse()` will need to be updated.
 1. (`ssh <user>@<host> && cd public_html/api && vendor/bin/drush cr && vendor/bin/drush sql-dump > YYYYMMDD.sql`) Download the live database from the production server. 
 1. `lando db-import <filename>` (Import that database into the local development site)
 1. Clear data before importing:
